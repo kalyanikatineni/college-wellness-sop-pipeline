@@ -1,0 +1,21 @@
+
+[
+  {
+    "evidence_id": "PH-001",
+    "source": "Sample Public Health Guidance",
+    "section": "Student Support",
+    "version": "1.0",
+    "jurisdiction": "IN",
+    "status": "current",
+    "text": "Early identification, professional counselling, timely referral and follow-up are important for student wellbeing."
+  },
+  {
+    "evidence_id": "PH-002",
+    "source": "Sample Emergency Support Guidance",
+    "section": "Emergency Response",
+    "version": "1.0",
+    "jurisdiction": "IN",
+    "status": "current",
+    "text": "Emergency support should use verified local emergency contacts and appropriate professional services."
+  }
+]
